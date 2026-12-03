@@ -58,7 +58,7 @@ const env = {
   },
   jwtSecret: process.env.JWT_SECRET,
   sessionHours: Number(process.env.SESSION_HOURS) || 24,
-  cookieName: process.env.COOKIE_NAME || 'circulogy_admin_token',
+  cookieName: process.env.COOKIE_NAME || 'konsole_admin_token',
   cookieSameSite: sameSite,
 };
 
